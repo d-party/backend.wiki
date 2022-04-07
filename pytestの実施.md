@@ -11,6 +11,7 @@ d-party Backend ではDjangoコンテナに対して、***pytestによるテス�
 Djangoコンテナ内でpoetryにインストールしたpytestコマンドを実行することでテストを実施できます。
 
 ```bash
+docker-compose exec django bash
 poetry run pytest
 ```
 
