@@ -1,1 +1,0 @@
-d-party-Backendの開発に必要なwikiになります。
