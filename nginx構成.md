@@ -30,7 +30,7 @@ docker-composeで起動時には、この設定が読み込まれます。
 
 ## テンプレート
 
-templateディレクトリには、各ポートごとに設定を配置しています。
+templatesディレクトリには、各ポートごとに設定を配置しています。
 nginxのserver_nameを環境変数に合わせて自動的に設定できるように、templateを導入しています。
 Templateディレクりに、.templateファイルを配置することで、nginxコンテナ立ち上げ時に自動的に、envsubstが環境変数を変換した後、conf.dディレクトリに配置されます。
 
