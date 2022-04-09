@@ -13,6 +13,7 @@ d-party-Backendの開発に必要なtipsを集約しています。
 ### 運営/設計
 
 - [コンテナ構成](https://github.com/d-party/d-party-Backend/wiki/%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E6%A7%8B%E6%88%90)
+- [バージョン基準](https://github.com/d-party/d-party-Backend/wiki/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E5%9F%BA%E6%BA%96)
 
 ### 開発
 
