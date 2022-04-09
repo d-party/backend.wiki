@@ -43,6 +43,14 @@ Templateディレクりに、.templateファイルを配置することで、ngi
 
 conf.dディレクトリはルートディレクトリではなくすべての設定は行えないため、nginx.confがconf.dディレクトリの.confファイルをすべて読み込む方式をとっています。
 
+## 静的ファイル
+
+静的ファイルは、```docker-compose up```時にコンテナ内の`\static`に配置されます。
+これは、`./Django/static`をマウントしています。
+`./Django/static`はDjangoコンテナでもマウントしており、Djangoコンテナ内にてcollectstaticsを実行時にこのディレクトリに静的ファイルが収集されます。
+
+静的ファイルを更新したい場合、Djangoコンテナにてcollectstaticsを実行後に、nginxを再起動する必要があります。
+
 ## .well-known
 
 ssl対応などの際に.well-knownの開放が求められる場合があります。
